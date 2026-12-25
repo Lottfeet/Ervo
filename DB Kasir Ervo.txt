@@ -1,0 +1,11 @@
+ * ==============================================================
+ * ERVO STORE POS - Konfigurasi Database cPanel MySQL / MariaDB
+ * ==============================================================
+ * 
+ * Silakan sesuaikan data koneksi di bawah ini dengan database cPanel Anda:
+ */
+define('DB_HOST', 'localhost');
+define('DB_NAME', 'hump6894_ervopos');     // Ganti dengan nama database cPanel Anda
+define('DB_USER', 'hump6894_ervopos'); // Ganti dengan username user database cPanel Anda
+define('DB_PASS', '10203040@kasir'); // Ganti dengan password database cPanel Anda
+define('DB_PORT', '3306');
